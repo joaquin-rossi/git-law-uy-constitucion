@@ -1,3 +1,3 @@
 # Disposición D
 
-La Asamblea General, en reunión de ambas Cámaras, dentro de los quince días siguientes a la iniciación de la próxima Legislatura, procederá a fijar las asignaciones que percibirán el Presidente, el Vicepresidente de la República y los Intendentes Municipales que resultaren electos de acuerdo con este proyecto de reforma constitucional.
+Mientras no se dicte la ley prevista en el artículo 265, la provisión de las vacantes que se produzcan en las Juntas Departamentales, así como la convocatoria de suplentes por impedimento temporal o licencia de los titulares, se regirán por las leyes que regulan ambas materias para la Cámara de Diputados.
