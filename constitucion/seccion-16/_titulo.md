@@ -1,3 +1,3 @@
 # Sección XVI
 
-Del Gobierno y administración de los Departamentos
+DEL GOBIERNO Y DE LA ADMINISTRACION DE LOS DEPARTAMENTOS

@@ -1,3 +1,3 @@
 # Sección II
 
-Derechos, deberes y garantías
+DERECHOS, DEBERES Y GARANTIAS

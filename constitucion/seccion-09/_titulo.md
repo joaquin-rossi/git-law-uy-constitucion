@@ -1,3 +1,3 @@
 # Sección IX
 
-Del Poder Ejecutivo
+DEL PODER EJECUTIVO

@@ -1,3 +1,3 @@
 # Sección I
 
-De la Nación y su soberanía
+DE LA NACION Y SU SOBERANIA

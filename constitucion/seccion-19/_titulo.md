@@ -1,3 +1,3 @@
 # Sección XIX
 
-De la observancia de las leyes antiguas, cumplimiento y reforma de la presente Constitución
+DE LA OBSERVANCIA DE LAS LEYES ANTERIORES. DEL CUMPLIMIENTO Y DE LA REFORMA DE LA PRESENTE CONSTITUCION

@@ -1,3 +1,3 @@
 # Sección IV
 
-De la forma de Gobierno y sus diferentes Poderes
+DE LA FORMA DE GOBIERNO Y SUS DIFERENTES PODERES

@@ -1,3 +1,3 @@
 # Sección XV
 
-Del Poder Judicial
+DEL PODER JUDICIAL

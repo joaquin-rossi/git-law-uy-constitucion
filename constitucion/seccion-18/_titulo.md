@@ -1,3 +1,3 @@
 # Sección XVIII
 
-De la justicia electoral
+DE LA JUSTICIA ELECTORAL

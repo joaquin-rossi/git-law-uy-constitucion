@@ -1,3 +1,3 @@
 # Sección VIII
 
-De las relaciones entre el Poder Legislativo y el Poder Ejecutivo
+DE LAS RELACIONES ENTRE EL PODER LEGISLATIVO Y EL PODER EJECUTIVO

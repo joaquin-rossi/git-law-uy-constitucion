@@ -1,3 +1,3 @@
 # Sección III
 
-De la ciudadanía y sus derechos; modos de suspenderse y perderse
+DE LA CIUDADANIA Y DEL SUFRAGIO

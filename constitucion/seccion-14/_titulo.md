@@ -1,3 +1,3 @@
 # Sección XIV
 
-Consejo de la Economía Nacional
+DEL CONSEJO DE LA ECONOMIA NACIONAL

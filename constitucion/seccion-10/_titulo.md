@@ -1,3 +1,3 @@
 # Sección X
 
-De los Ministros de Estado
+DE LOS MINISTROS DE ESTADO

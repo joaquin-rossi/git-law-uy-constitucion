@@ -1,3 +1,3 @@
 # Sección V
 
-Del Poder Legislativo
+DEL PODER LEGISLATIVO
