@@ -112,35 +112,27 @@ Esta Dirección estará a cargo de un Director General Asistido por un Subdirect
 
 ## Artículo 14
 
-La dirección General de la Seguridad Social se compone orgánicamente con las siguientes unidades administrativas a ella subordinadas:
+La Dirección General de la Seguridad Social se compone orgánicamente con las siguientes Unidades Administrativas a ella subordinadas:
 
-a) Dirección de las Asignaciones familiares;
+a) Dirección de las Asignaciones Familiares y de los Seguros Sociales por Enfermedad y Desempleo;
 
-b) Dirección de los Seguros Sociales por Enfermedad;
+b) Dirección de las Pasividades Civiles y Escolares;
 
-c) Dirección de los Seguros por Desempleo;
+c) Dirección de las Pasividades de la Industria y el Comercio;
 
-d) Dirección de las Pasividades Civiles y Escolares;
+d) Dirección de las Pasividades Rurales y del Servicio Doméstico;
 
-e) Dirección de las Pasividades de la Industria y el Comercio;
+e) Centro de Procesamiento de Datos;
 
-f) Dirección de las Pasividades Rurales y del Servicio Doméstico;
-
-g) Centro de Procesamiento de Datos;
-
-h) Unidad de Fiscalización y Recaudación.
+f) Unidad de Recaudación y Fiscalización.
 
 ## Artículo 15
 
-Compete a las unidades administrativas enumeradas en los apartados a), b), c), d), e) y f) del artículo anterior proyectar el otorgamiento de las prestaciones que cubren la contingencias protegidas por el sistema de seguridad social en la forma que a continuación se determina:
+El cometido de las Unidades Administrativas enumeradas en los apartados a), b), c) y d) del artículo anterior es proyectar el otorgamiento de las prestaciones que cubren las contingencias protegidas por el Sistema de Seguridad Social en la forma que a continuación se determina:
 
-1) A la Dirección de las Asignaciones Familiareslas relativas a la maternidad la infancia y la familia;
+1) A la Dirección de las Asignaciones Familiares y de los Seguros Sociales por Enfermedad y Desempleo, las relativas a: Maternidad, Infancia, Familia, Pérdida de la Integridad Psicosomática del Trabajador y Desocupación Forzosa;
 
-2) A la Dirección de los Seguros Sociales por Enfermedad las relativas a la pérdida de la integridad psicosomática del trabajador;
-
-3) A la Dirección de los Seguros por Desempleo las relativas a la desocupación forzosa;
-
-4) A ls Dirección de Pasividades las relativas a la vejez, muerte y determinadas formas de incapacidad.
+2) A las Direcciones de Pasividades, las relativas a la Vejez, Muerte y determinadas formas de Incapacidad.
 
 ## Artículo 16
 
@@ -322,7 +314,7 @@ b) Jubilación especial:
 
 2. La incapacidad absoluta y permanente para el empleo o profesión habitual, sobrevenida en situación de actividad, cualquiera sea la causa que haya originado la incapacidad.
 
-Esta prestación se servirá por un plazo de hasta dos años contados desde la fecha en que la incapacidad se repute permanente o desde el vencimiento del período de cobertura de las prestaciones por enfermedad, salvo que al término indicado el afiliado acredite encontrarse incapacitado en forma absoluta y permanente para todo trabajo a través de la aplicación de los artículos 37 y 38 en cuyo caso la prestación se regulará por el numeral 1;
+Esta prestación se servirá por un plazo de hasta cinco años, en función de la edad del afiliado y el grado de su capacidad remanente, contados desde la fecha en que la incapacidad se repute permanente o desde el vencimiento del período de cobertura de las prestaciones por enfermedad, salvo que al término indicado acredite encontrarse incapacitado en forma absoluta y permanente para todo trabajo a través de la aplicación de los artículos 37 y 38 en cuyo caso la prestación se regulará por el numeral 1;
 
 c) Jubilación anticipada:
 
@@ -347,6 +339,8 @@ d) Jubilación por edad avanzada:
 El cumplimiento de setenta años de edad en el hombre y de sesenta y cinco años de edad en la mujer, siempre que se acrediten diez años de servicios efectivos como mínimo, se encuentre o no en actividad a la fecha de configuración de tal causal.
 
 Cuando se computen servicios bonificados, se adicionará a la edad real y a los servicios reales la bonificación que corresponda.
+
+Este beneficio, será único e incompatible con la percepción de toda otra jubilación o retiro.
 
 ## Artículo 36
 
@@ -388,7 +382,7 @@ c) La desaparición del trabajador o jubilado en un siniestro conocido de manera
 
 (Beneficiarios). Se consideran beneficiarios con derecho a pensión las siguientes personas:
 
-a) La viuda;
+a) La viuda y divorciadas;
 
 b) Los hijos solteros menores de veintiún años;
 
@@ -398,21 +392,25 @@ d) El viudo absolutamente incapacitado para todo trabajo;
 
 e) Los padres absolutamente incapacitados para todo trabajo;
 
-f) Las hijas solteras mayores de veintiún años, supérstites a la viuda o al viudo incapacitado, que acrediten haberse dedicado pura y exclusivamente al cuidado de sus padres y hermanos.
+f) Las hijas solteras, que a la fecha del deceso del causante, tengan cuarenta y cinco años de edad o más y acrediten haberse dedicado pura y exclusivamente al cuidado de sus padres o hermanos, cuando al causante no sucedan viuda o viudo incapacitado con derecho a pensión.
 
-Las referencias a padres e hijos comprenden tanto a los legítimos como naturales, adoptivos o adoptantes.
+Las referencias a padres e hijos, comprenden tanto a los legítimos como naturales, adoptivos o adoptantes.
 
-El derecho a pensión de los hijos solteros menores de veintiún años, o mayores incapacitados para todo trabajo se configurará en el caso de no existir viuda o viudo con derecho a pensión, o cuando éstos, en el goce del beneficio, pierden el derecho por cualquiera de los impedimentos establecidos en el presente título.
+El derecho a pensión de los hijos solteros menores de veintiún años o mayores incapacitados para todo trabajo, se configurarán en el caso de no existir viuda o viudo con derecho a pensión, o cuando éstos en el goce del beneficio fallezcan o pierdan el derecho por cualquiera de los impedimentos establecidos en el presente Título.
 
-Lo dispuesto en el inciso anterior, no será aplicable en el caso de hijos de anteriores matrimonios del causante o naturales, los que concurrirán en todos los casos, con los demás beneficiarios.
+Lo dispuesto en el inciso anterior, no será aplicable en el caso de hijos de anteriores matrimonios del causante, cuando no exista madre divorciada, o naturales, los que concurrirán en todos los casos, con los demás beneficiarios.
 
 ## Artículo 43
 
-(Condiciones del derecho). Los beneficiarios mencionados en los literales c), d), e) y f) del artículo anterior deberán acreditar, además, que carecen de medios de vida que les permitan subvenir a su sustento, el que debió estar a cargo del causante en forma total o principal.
+(Condiciones del Derecho). Las divorciadas, deberán acreditar que a la fecha del fallecimiento del causante eran beneficiarias de pensión alimenticia servida por el mismo y decretada u homologada judicialmente.
 
-Los hijos adoptivos o los padres adoptantes deberán probar, además de lo establecido precedentemente, que han integrado de hecho un hogar común con el causante, conviviendo en su morada y constituyendo con el mismo una unidad moral y económica similar a la de la familia, siempre que esa situación fuese notoria y preexistente por lo menos en cinco años a la fecha de configurarse la causal pensionaria, aún cuando el cumplimiento de las formalidades legales de adopción fuese más reciente.
+Los beneficiarios mencionados en los literales c), d), e) y f) del artículo anterior, deberán acreditar además, que carecen de medios de vida que les permitan subvenir a su sustento, el que debió estar a cargo del causante en forma total o principal.
 
-Cuando la causal pensionaria se opere antes que el adoptado haya cumplido los diez años de edad, se exigirá, cuando menos que haya convivido con el causante la mitad de su edad a dicha fecha. El derecho a esta pensión excluye la causada por vínculo de consanguinidad.
+Los hijos adoptivos o los padres adoptantes, en todo caso, deberán probar además de lo que se establece precedentemente que han integrado de hecho un hogar común con el causante, conviviendo en su morada y constituyendo con el mismo una unidad moral y económica similar a la de la familia, siempre que esta situación fuese notoria y preexistente, por lo menos, en cinco años a la fecha de configurarse la causal pensionaria, aún cuando el cumplimiento de las formalidades legales de adopción fuese más reciente.
+
+Cuando la causal pensionaria se opere antes que el adoptado haya cumplido los diez años de edad, se exigirá, cuando menos que haya convivido con el causante la mitad de su edad a dicha fecha. El derecho a esta pensión, excluye la causada por vínculo de consanguinidad.
+
+En el caso de la hija adoptiva, soltera, mayor de cuarenta y cinco años, comprendida en el literal f) del artículo 42 del Acto Institucional Nº 9, la adopción debió haberse verificado con anterioridad al cumplimiento de la edad de veintiún años.
 
 ## Artículo 44
 
@@ -460,7 +458,17 @@ Los extranjeros o ciudadanos legales deberán tener, por lo menos, quince años 
 
 ## Artículo 52
 
-(Sueldo básico de jubilación). - El sueldo básico de jubilación será el promedio actualizado de las asignaciones computables (artículo 49) de los últimos tres años de actividad. La actualización de dicho promedio se hará hasta el mes inmediato anterior al del cese de actividad, de acuerdo al Índice Medio de Salarios elaborado conforme al artículo 39 de la ley 13.728 de 17 de diciembre de 1968. Esta disposición no regirá para el caso de la jubilación por incapacidad si el tiempo de servicios computados no alcanza a tres años, en cuyo caso se tomará el promedio actualizado correspondiente al período efectivamente trabajado.
+(Sueldo básico de jubilación). - El sueldo básico de jubilación, se calculará promediando los resultados que surjan de la actualización de las asignaciones computables (artículo 49 del Acto Institucional Nº 9). Dicha actualización, se hará hasta el mes inmediato anterior al del cese en la actividad de acuerdo al Indice Medio de Salarios elaborado conforme al artículo 39 de la ley 13.728, de 17 de diciembre de 1968.
+
+A los efectos de tal actualización, se tomarán en cuenta las asignaciones computables en función del cese en la actividad en los siguientes períodos finales de actuación:
+
+a) Cesantes desde el 23 de octubre de 1979 hasta el 22 de octubre de 1982, tres años;
+
+b) Cesantes desde el 23 de octubre de 1982 hasta el 22 de octubre de 1983, cuatro años;
+
+c) Cesantes desde el 23 de octubre de 1983 hasta el 22 de octubre de 1984, cinco años;
+
+b) Cesantes desde el 23 de octubre de 1984, seis años.
 
 Facúltese al Poder Ejecutivo para establecer el procedimiento de cálculo de sueldo básico en el caso de actividades, en que, por la forma de su retribución; se computen únicamente asignaciones fictas.
 
@@ -494,25 +502,33 @@ En el caso de causante jubilado, será la última asignación de pasividad.
 
 ## Artículo 55
 
-(Asignación de pensión). La asignación de pensión será:
+(Asignación de Pensión). La asignación de pensión será:
 
-a) Si se trata de la viuda o viudo o hija soltera mayor de veintiún años, con núcleo familiar integrado por hijos menores de veintiún años o mayores incapacitados totalmente para el trabajo el 75% (setenta y cinco por ciento) del sueldo básico de pensión;
+a) Si se trata de la viuda o viudo o divorciada o hija soltera mayor de cuarenta y cinco años, con núcleo familiar integrado por hijos menores de veintiún años, o mayores incapacitados totalmente para el trabajo, el 75% (setenta y cinco por ciento) del sueldo básico de pensión;
 
-b) Si se trata de la viuda o viudo o hija soltera mayor de veintiún años, con o sin núcleo familiar en concurrencia con hijos, de anteriores matrimonios, hijos naturales o padres del causante, el 75% (setenta y cinco por ciento) del sueldo básico de pensión;
+b) Si se trata de la viuda o viudo o divorciada o hija soltera mayor de cuarenta y cinco años, con o sin núcleo familiar en concurrencia con hijos de anteriores matrimonios, hijos naturales o padres del causante, el 75% (setenta y cinco por ciento) del sueldo básico de pensión;
 
-c) Si se trata exclusivamente de la viuda o viudo, o hija soltera mayor de veintiún años, o hijos del causante, el 66% (sesenta y seis por ciento) del sueldo básico de pensión;
+c) Si se trata exclusivamente de la viuda o viudo o divorciada o hija soltera mayor de cuarenta y cinco años o hijos del causante, el 66% (sesenta y seis por ciento) del sueldo básico de pensión;
 
 d) Si se trata de hijos en concurrencia con los padres del causante, el 66% (sesenta y seis por ciento) del sueldo básico de pensión;
 
-e) Si se trata exclusivamente de los padres del causante, el 50% (cincuenta por ciento) del sueldo básico de pensión.
+e) Si se trata exclusivamente de las divorciadas o padres del causante, el 50% (cincuenta por ciento) del sueldo básico de pensión.
 
 ## Artículo 56
 
 (Distribución de la asignación de pensión). En caso de concurrencia de beneficiarios, la distribución de la asignación de pensión se efectuará con arreglo a las siguientes normas:
 
-a) A la viuda o viudo o hija soltera mayor de veintiún años, con núcleo familiar, en concurrencia con otros beneficiarios, le corresponderá el 70% (setenta por ciento) de la asignación de pensión y el remanente se distribuirá en partes iguales entre los restantes copartícipes de la pensión;
+a) A la viuda o viudo o divorciada o hija soltera mayor de cuarenta y cinco años, con núcleo familiar, en concurrencia con otros beneficiarios, le corresponderá el 70% (setenta por ciento) de la asignación de pensión.
 
-b) A la viuda o viudo o hija soltera mayor de veintiún años, sin núcleo familiar, en concurrencia con otros beneficiarios, le corresponderá el 60% (sesenta por ciento) de la asignación de pensión, y el remanente se distribuirá en partes iguales entre los restantes copartícipes de la pensión;
+Cuando concurran con grupo familiar la viuda y divorciada o éstas e hija soltera mayor de cuarenta y cinco años la distribución de dicho porcentaje se hará por partes iguales a cada categoría. En el caso, de que una sola de las categorías integre núcleo familiar su cuota parte será superior en un 14% (catorce por ciento) a la del resto de los beneficiarios.
+
+El remanente de la asignación de pensión, se distribuirá en partes iguales entre los restantes copartícipes de pensión;
+
+b) A la viuda o viudo o divorciado o hija soltera mayor de cuarenta y cinco años, sin núcleo familiar en concurrencia con otros beneficiarios, le corresponderá el 60% de la asignación de pensión.
+
+Cuando concurran la viuda y divorciada o éstas y la hija soltera mayor de cuarenta y cinco años, la distribución e dicho porcentaje se hará por partes iguales a cada categoría.
+
+El remanente, se distribuirá en partes iguales entre los restantes copartícipes de pensión;
 
 c) En los demás casos, la asignación de pensión se distribuirá en partes iguales.
 
@@ -539,6 +555,8 @@ b) Por el cumplimiento de veintiún años de edad en el caso de los hijos, salvo
 c) Por hallarse el beneficiario al momento del fallecimiento del causante en alguna de las situaciones de desheredación o indignidad previstas en los artículos 842, 899, 900 y 901 del Código Civil;
 
 d) Por haber sido condenado por delito de lesa Nación.
+
+e) Por recuperar su capacidad antes de los cuarenta y cinco años de edad o mejorar de fortuna los beneficiarios a que se refieren los literales c), d), e) y f) del artículo 42 del Acto Institucional Nº 9.
 
 ## Artículo 61
 
@@ -632,7 +650,7 @@ Cuando se acumule más de una pasividad, el límite establecido en el inciso pri
 
 La liquidación de los aumentos se efectuará a partir del 1º de abril de cada año.
 
-Facúltase al Poder Ejecutivo a establecer índices diferentes cuando lo considere necesario y a disponer adelantos a cuenta del ajuste anual antes de la fecha indicada en el inciso anterior.
+Facúltase al Poder Ejecutivo a establecer índices diferentes así como diferenciales al igual que adelantos a cuenta del ajuste anual, en forma racionalmente proporcionada a las posibilidades económicas de la República, procurando satisfacer las necesidades reales del beneficiario.
 
 ## Artículo 74
 
@@ -710,9 +728,15 @@ Tampoco regirán para las pensiones cuyos causantes hayan fallecido con anterior
 
 (Opciones). Podrán optar entre quedar comprendidos en el régimen legal que se deroga, con las limitaciones establecidas en el artículo precedente, o en las disposiciones del presente Acto Institucional:
 
-a) Los que, sin ser jubilados, hubiesen adquirido derecho y configurado causal de jubilación por el régimen legal que se sustituye o lo adquiriesen antes de la vigencia del presente Acto excepto para las causales de jubilación por despido y maternidad;
+a) Los que, sin se jubilados y hayan cumplido o cumplan la edad mínima a que se refiere el artículo 35 literal a) del Acto Institucional Nº 9, hubiesen adquirido derecho y configurado causal de jubilación por el régimen legal sustituido por dicho Acto, al 23 de octubre de 1979, excepto la de despido y maternidad.
+
+El cumplimiento de la edad mínima a que se refiere el numeral anterior, no será exigible a quienes por el régimen derogado, hubieran adquirido causal jubilatoria al 23 de octubre de 1981, correspondiente a servicios bonificados o cómputos especiales cuya calificación estuviera fundada en los presupuestos de hecho previstos en el artículo 70 del Acto Institucional Nº 9.
+
+Asimismo, quedan exceptuados, quienes a la fecha del presente Acto Institucional, hubieren acreditado el cese en la actividad ante los distintos organismos integrantes del Sistema de Seguridad Social.
 
 b) los actuales titulares de cargos a que se refiere el artículo 35, literal c), numerales 1, 2, 3 y 4.
+
+Las jubilaciones percibidas por quienes hayan hecho o hagan uso de la opción prevista por el literal a) del artículo 83 del Decreto Constitucional Nº 9, no serán reajustadas por el procedimiento previsto por el artículo 73 de dicho Acto Institucional, ni percibirán adelantos a cuenta en tanto las mismas superen el 70% (setenta por ciento) del sueldo promedio tomado como base para el cálculo de la jubilación, actualizado en función del índice medio de salarios elaborado conforme al artículo 39 de la ley 13.728, de 17 de diciembre de 1968, excepto cuando dicho porcentaje sea igual o inferior al mínimo previsto por el inciso final del artículo 53 del Acto Institucional Nº 9 a la fecha del cese.
 
 ## Artículo 84
 
