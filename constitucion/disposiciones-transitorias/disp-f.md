@@ -1,3 +1,3 @@
 # Disposición F
 
-Los actuales Intendentes y miembros de las Juntas Departamentales, continuarán en el ejercicio de sus funciones hasta el término de sus mandatos y podrán ser elegidos para integrar Concejos o Juntas Departamentales, debiendo, los Intendentes, en tal caso, renunciar sus cargos dos meses antes de la fecha de la elección.
+Si al cabo de un año de vigencia de la presente Constitución no se hubiere sancionado la ley agraria a que se refiere el Artículo 5º, el Estado queda autorizado a iniciar las expropiaciones de los predios que superen el límite de 2.500 hectáreas.

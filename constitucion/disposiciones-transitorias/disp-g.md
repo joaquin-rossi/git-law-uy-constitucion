@@ -1,3 +1,5 @@
 # Disposición G
 
-Las normas referentes a los Gobiernos Departamentales establecidas en la Sección XVI, se aplicarán a partir del 15 de febrero de 1955, salvo en todo lo que se relaciona con las elecciones de los primeros Concejos y Juntas Departamentales. Hasta esa fecha quedan en vigencia todas las actuales disposiciones relativas al Gobierno y Administración de los Departamentos. Las actuales Juntas Departamentales fijarán antes de la fecha de las próximas elecciones, las dotaciones de los miembros de los primeros Concejos Departamentales.
+Mientras no se dicte la ley a que se refiere el Art. 167º, tal como aparece modificado por el Artículo 20º de la presente reforma, el número, la denominación y las atribuciones y competencia en razón de materia de los Ministerios, serán los actualmente vigentes.
+
+Dicha ley deberá adjudicar a la competencia de uno de los Ministerios, con carácter exclusivo, las materias a que se refiere el Art. 67º, tal como aparece modificado por el Artículo 13º de la presente reforma.

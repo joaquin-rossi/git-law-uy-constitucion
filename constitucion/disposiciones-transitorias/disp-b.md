@@ -1,3 +1,5 @@
 # Disposición B
 
-Los actuales Presidente y Vicepresidente de la República seguirán en el desempeño de sus funciones hasta el 1º de marzo de 1952, fecha en la cual se efectuará la trasmisión del Poder Ejecutivo al Consejo Nacional de Gobierno, y podrán ser elegidos para integrar ese Cuerpo.
+Si dentro de los 180 días de promulgada la presente Constitución no hubieren sido sancionadas las leyes a que se refiere el párrafo primero del Art. 205º, los Consejos respectivos convocarán a elecciones al Cuerpo Docente para designar cinco representantes.
+
+Una vez proclamados dichos representantes, pasarán a constituir el Consejo Directivo del Ente, permaneciendo en el ejercicio de dichas funciones hasta tanto sea dictada la ley.
