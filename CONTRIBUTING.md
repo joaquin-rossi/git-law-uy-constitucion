@@ -2,4 +2,4 @@
 
 Las reglas vigentes están en la propia Constitución:
 
-- [Artículo 331](constitucion/seccion-19/capitulo-03/art-331.md)
+- [Artículo 238](constitucion/seccion-18/capitulo-03/art-238.md)
