@@ -1,5 +1,3 @@
 # Disposición C
 
-El actual Vicepresidente de la República desde el 1º de marzo de 1952 hasta el 15 de febrero de 1955, integrará la Cámara de Senadores y continuará desempeñando la presidencia de la misma y de la Asamblea General.
-
-En caso de vacancia temporal o definitiva, será sustituido en sus funciones por el primer titular de la lista más votada del lema con que fue electo, convocándose al suplente correspondiente de dicha lista.
+Las listas de candidatos para las Juntas Electorales, creadas por la ley Nº 7.690, de 9 de enero de 1924, se incluirán en la misma hoja de votación en que figuren candidatos a cargos nacionales.

@@ -1,5 +1,3 @@
 # Disposición D
 
-El primer Consejo Nacional de Gobierno será presidido hasta el 1º de marzo de 1955 por el Consejero Nacional que el Consejo designe por mayoría absoluta de votos de sus componentes.
-
-En caso de vacancia definitiva o temporal se procederá a nueva elección para designar a quien haya de sustituirlo.
+La Asamblea General, en reunión de ambas Cámaras, dentro de los quince días siguientes a la iniciación de la próxima Legislatura, procederá a fijar las asignaciones que percibirán el Presidente, el Vicepresidente de la República y los Intendentes Municipales que resultaren electos de acuerdo con este proyecto de reforma constitucional.

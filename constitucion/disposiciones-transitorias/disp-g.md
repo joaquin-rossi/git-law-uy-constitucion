@@ -1,3 +1,13 @@
 # Disposición G
 
-Las normas referentes a los Gobiernos Departamentales establecidas en la Sección XVI, se aplicarán a partir del 15 de febrero de 1955, salvo en todo lo que se relaciona con las elecciones de los primeros Concejos y Juntas Departamentales. Hasta esa fecha quedan en vigencia todas las actuales disposiciones relativas al Gobierno y Administración de los Departamentos. Las actuales Juntas Departamentales fijarán antes de la fecha de las próximas elecciones, las dotaciones de los miembros de los primeros Concejos Departamentales.
+Un Directorio integrado en la forma que se indica seguidamente, regirá el Instituto Nacional de Colonización:
+
+a) un Presidente designado por el Poder Ejecutivo en la forma prevista en el artículo 187;
+
+b) un delegado del Ministerio de Ganadería y Agricultura;
+
+c) un delegado del Ministerio de Hacienda;
+
+d) un miembro designado por el Poder Ejecutivo, que deberá elegirlo de una lista integrada con dos candidatos propuestos por la Universidad de la República y dos candidatos propuestos por la Universidad del Trabajo del Uruguay; y
+
+e) un miembro designado por el Poder Ejecutivo, que deberá elegirlo de entre los candidatos propuestos por las organizaciones nacionales de productores, las cooperativas agropecuarias y las sociedades de fomento rural, cada una de las cuales tendrá derecho a proponer un candidato.

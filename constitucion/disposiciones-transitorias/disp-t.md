@@ -1,3 +1,3 @@
 # Disposición T
 
-Los juicios en trámite iniciados contra los funcionarios y el órgano del Estado de que dependen, de acuerdo con el artículo 24 de la Constitución vigente, proseguirán en adelante exclusivamente contra el órgano del Estado demandado sin perjuicio de lo dispuesto en el artículo 25 de la presente Constitución.
+Los miembros del actual Consejo Nacional de Gobierno podrán ser elegidos para desempeñar los cargos de Presidente o Vicepresidente de la República; y los miembros de los actuales Concejos Departamentales podrán serlo para desempeñar los cargos de Intendentes Municipales. Las prohibiciones establecidas en el artículo 201 no se aplicarán en la elección nacional de 1966.

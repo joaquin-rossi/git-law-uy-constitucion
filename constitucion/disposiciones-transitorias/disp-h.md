@@ -1,3 +1,3 @@
 # Disposición H
 
-Los actuales impuestos establecidos por la Ley sobre las fuentes de recursos contenidas en el artículo 297, continuarán en vigencia hasta que sean derogados o modificados por los Gobiernos Departamentales, salvo los adicionales nacionales a que se refiere el numeral 1º del artículo referido.
+A partir del 1º de marzo de 1967, y hasta tanto la ley, por mayoría absoluta del total de componentes de cada una de las Cámaras, establezca la integración del Directorio del Banco Central de la República y sus competencias, este organismo, estará integrado en la forma indicada en el apartado 1º de la Cláusula F) de estas Disposiciones Transitorias, y tendrá los cometidos y atribuciones que actualmente corresponden al Departamento de Emisión del Banco de la República.

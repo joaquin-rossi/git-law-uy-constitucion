@@ -1,3 +1,3 @@
 # Disposición L
 
-El Tribunal de lo Contencioso-Administrativo se constituirá inmediatamente después de su designación y asumirá jurisdicción a partir del 1º de marzo de 1952.
+Los juicios en trámite iniciado contra los funcionarios y el órgano del Estado de que depende, de acuerdo con el artículo 24 de la Constitución aprobada por plebiscito de ratificación el 29 de noviembre de 1942, proseguirán en adelante exclusivamente contra el órgano del Estado demandado, sin perjuicio de lo dispuesto en el artículo 25 de la presente Constitución.

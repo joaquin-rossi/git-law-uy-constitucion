@@ -1,3 +1,3 @@
 # Disposición S
 
-Los actuales Secretarios de las Intendencias Municipales conservarán su jerarquía funcional y su asignación presupuestal, sin perjuicio de lo dispuesto en el artículo 280.
+En el plazo de un año, el Poder Ejecutivo elevará al Poder Legislativo, el proyecto de ley a que se refiere el artículo 202.

@@ -1,5 +1,3 @@
 # Disposición A
 
-Los miembros titulares del primer Consejo Nacional de Gobierno y sus correspondientes suplentes, serán designados por dos tercios de votos del total de componentes de la Asamblea General, reunida en sesión especial, dentro de los treinta días de promulgada la presente Ley Constitucional.
-
-El primer Consejo Nacional de Gobierno se instalará el 1º de marzo de 1952 y sus miembros cesarán el 1º de marzo de 1955.
+Si el plebiscito fuera proclamado afirmativo, por resolución firme de la Corte Electoral, la presente reforma entrará en vigor con fuerza obligatoria, a partir del 15 de febrero de 1967.
