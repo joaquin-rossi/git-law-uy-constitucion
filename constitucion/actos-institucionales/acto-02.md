@@ -70,10 +70,6 @@ a) Para la determinación de los objetivos nacionales y la formulación de las p
 
 b) Para la formulación de los Principios y bases fundamentales que presidirán, de acuerdo con el artículo 4º inciso e) del presente decreto, la redacción del nuevo texto constitucional".
 
-## Artículo 9
-
-Los militares y el personal policial, en actividad, sin distinción de grados, tienen suspendido el ejercicio de todos los derechos políticos, incluido el voto.
-
 ## Artículo 10
 
 Los titulares de los cargos reclutados por procedimiento electoral serán provistos, en caso de vacancia de acuerdo con las normas del presente decreto hasta la proclamación de las primeras elecciones generales.
