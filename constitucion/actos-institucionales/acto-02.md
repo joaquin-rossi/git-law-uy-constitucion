@@ -40,20 +40,6 @@ En casos de vacancia de la Presidencia de la República el Presidente del Consej
 
 La norma precedente, rige asimismo para el presente mandato presidencial.
 
-## Artículo 4
-
-Al consejo de Estado compete:
-
-a) La actividad legislativa. Los proyectos de leyes en materias que la Constitución vigente no declara de iniciativa privativa del Poder Ejecutivo serán sometidos previamente al estudio de éste;
-
-b) Las funciones de control y co-administración que la Constitución atribuía a la ex Asamblea General;
-
-c) Acusar ante el Consejo de la Nación a los titulares de los cargos que se mencionan en el artículo 1º inciso b) del presente decreto;
-
-d) Controlar la gestión del Poder Ejecutivo relacionada con el respeto de los derechos individuales y con la sumisión de dicho Poder a las normas constitucionales y legales;
-
-e) Preparar el anteproyecto de Constitución, que se someterá a ratificación popular, de acuerdo con los principios que emanan de las pautas formalmente consagradas, los fundamentos de los Actos Institucionales y las bases a aprobar.
-
 ## Artículo 5
 
 Sustitúyase el inciso 4º del artículo 214º de la Constitución de la República, por el siguiente:
@@ -91,10 +77,6 @@ Los militares y el personal policial, en actividad, sin distinción de grados, t
 ## Artículo 10
 
 Los titulares de los cargos reclutados por procedimiento electoral serán provistos, en caso de vacancia de acuerdo con las normas del presente decreto hasta la proclamación de las primeras elecciones generales.
-
-## Artículo 11
-
-El proyecto de Constitución a que se refieren los artículos 4º y 8º del presente decreto, será aprobado (a los efectos de ser sometido a ratificación popular), por el Consejo de la Nación y el Poder Ejecutivo en pleno, corporizados en Asamblea Constituyente.
 
 ## Artículo 12
 
