@@ -1,3 +1,3 @@
 # Sección VI
 
-De la proposición, discusión, sanción y promulgación de las Leyes
+De las Sesiones de la Asamblea General. - Disposiciones comunes a ambas Cámaras. - De la Comisión Permanente

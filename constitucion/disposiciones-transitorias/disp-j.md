@@ -1,3 +1,3 @@
 # Disposición J
 
-Los actuales empleados municipales que sean inamovibles se conservarán en sus empleos en tanto que estos subsistan o se creen otros análogos, y no podrán ser destituidos sino en los casos previstos en el artículo 138.
+El término que para la duración del mandato de los miembros de la Suprema Corte de Justicia establece el artículo 213, regirá para los actuales miembros de la Alta Corte de Justicia a partir de la fecha de la promulgación de la Constitución.

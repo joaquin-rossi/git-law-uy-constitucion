@@ -1,3 +1,3 @@
 # Sección XII
 
-Derechos y garantías
+De los Entes Autónomos o Servicios Descentralizados

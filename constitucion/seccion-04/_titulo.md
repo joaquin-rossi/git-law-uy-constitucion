@@ -1,3 +1,3 @@
 # Sección IV
 
-Del Poder legislativo y sus Cámaras
+De la forma de Gobierno y sus diferentes Poderes

@@ -1,3 +1,3 @@
 # Sección VIII
 
-Del Consejo Nacional de Administración, sus atribuciones, deberes y prerrogativas
+De las relaciones entre el Poder Legislativo y el Poder Ejecutivo

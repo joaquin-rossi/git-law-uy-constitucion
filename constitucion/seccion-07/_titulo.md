@@ -1,3 +1,3 @@
 # Sección VII
 
-Del Poder Ejecutivo, sus atribuciones, deberes y prerrogativas
+De la proposición, discusión, sanción y promulgación de las Leyes

@@ -1,3 +1,1 @@
 # Disposiciones transitorias
-
-Capítulo único

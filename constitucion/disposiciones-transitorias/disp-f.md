@@ -1,5 +1,3 @@
 # Disposición F
 
-Los Consejeros y suplentes del primer Consejo Nacional se renovarán en la siguiente forma:
-
-Los tres primeros miembros de la lista durarán seis años, cuatro los tres siguientes y dos los últimos, correspondiendo a la minoría los puestos tercero, sexto y noveno de la lista.
+Para la adjudicación y distribución de Ministerios durante el período 1934-38, se atenderá a lo dispuesto por el artículo 163, referido a los lemas que hubieren concurrido a la elección de Senadores, sin perjuicio de lo dispuesto por el artículo 164.
